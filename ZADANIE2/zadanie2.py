@@ -37,17 +37,18 @@ def sumy_porcji(wiersze, rozmiar):
     Potok: wiersze_danych -> int -> porcje -> sum. Wiersze są
     pobierane dopiero wtedy, gdy odbiorca prosi o kolejną sumę.
     """
-    # UZUPEŁNIJ (3): liczby – leniwe int() tekstów z
-    # wiersze_danych(wiersze) (wyrażenie generatorowe);
-    # potem yield sumy każdej porcji z porcje(liczby, rozmiar)
+    teksty = wiersze_danych(wiersze)
+    # UZUPEŁNIJ (3): liczby – wyrażenie generatorowe int()
+    # dla każdego tekstu w teksty; potem przez yield oddaj
+    # sumę każdej porcji z porcje(liczby, rozmiar)
     ...
 
 
 if __name__ == "__main__":
     print("lista:", list(porcje([1, 2, 3, 4, 5, 6, 7], 3)))
     kwadraty = (liczba * liczba for liczba in range(1, 6))
-    print("generator:", list(porcje(kwadraty, 2)))
+    print("kwadraty 1–5:", list(porcje(kwadraty, 2)))
     plik = io.StringIO("# pomiary\n10\n20\n\n30\n# przerwa\n40\n50\n")
     sumy = sumy_porcji(plik, 2)
     print("typ wyniku:", type(sumy).__name__)
-    print("sumy:", list(sumy))
+    print("sumy (10, 20, 30, 40, 50):", list(sumy))
