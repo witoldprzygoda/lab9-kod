@@ -1,6 +1,6 @@
 # Lab. 9 – iteratory, generatory i menedżery kontekstu
 
-Pliki początkowe zadań. W plikach `zadanien.py` uzupełniamy tylko miejsca oznaczone komentarzem `# UZUPEŁNIJ`: wielokropek `...` zastępujemy kodem. Pozostałych części plików, nazw klas i funkcji oraz plików z katalogów `tests` nie zmieniamy.
+Pliki początkowe zadań. W plikach `zadanie1.py`, `zadanie2.py` i `zadanie3.py` uzupełniamy tylko miejsca oznaczone komentarzem `# UZUPEŁNIJ`: wielokropek `...` zastępujemy kodem. Pozostałych części plików, nazw klas i funkcji oraz plików z katalogów `tests` nie zmieniamy.
 
 | Zadanie | Plik | Temat |
 |---|---|---|
